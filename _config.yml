@@ -1,0 +1,61 @@
+### Site Settings ###
+title: Photo Gallery
+description: >-
+  A beautiful photo gallery powered by Jekyll and GitHub Pages.
+  Showcase your favorite moments in style.
+baseurl: ""  # Use "" for username.github.io, or "/repo-name" for project sites
+repository: ""  # e.g. username/username.github.io
+remote_theme: yousinix/portfolYOU
+open_new_tab: false
+
+### Plugins ###
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jemoji
+
+### Navbar Settings ###
+nav_exclude:
+  - pages/tags.html
+  - pages/404.html
+  - pages/index.md
+
+### Author Info ###
+author:
+  name: Your Name
+  image: https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop
+  email: your.email@example.com
+  github: your_username
+  instagram: your_username
+  # Add more: behance, dribbble, linkedin, twitter, etc.
+
+### Posts ###
+permalink: /blog/:title
+
+### Collections ###
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name
+
+### Defaults ###
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      comments: false
+
+### Exclude from processing ###
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - "*.log"

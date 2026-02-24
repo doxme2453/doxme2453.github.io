@@ -1,0 +1,9 @@
+- name: Adobe Lightroom
+  percentage: 95
+  color: primary
+- name: Adobe Photoshop
+  percentage: 75
+  color: secondary
+- name: Camera RAW
+  percentage: 90
+  color: success

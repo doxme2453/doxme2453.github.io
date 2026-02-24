@@ -1,0 +1,12 @@
+- name: Landscape
+  percentage: 90
+  color: primary
+- name: Portrait
+  percentage: 85
+  color: secondary
+- name: Street
+  percentage: 80
+  color: success
+- name: Editing
+  percentage: 88
+  color: info
